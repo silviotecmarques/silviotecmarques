@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 264" role="img" aria-labelledby="title desc">
+  <title id="title">Silvio Marques | Software e Automação</title>
+  <desc id="desc">Banner azul-marinho com detalhes em ciano, monograma SM e linhas de circuito.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0B0F19"/><stop offset="1" stop-color="#14253A"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#38BDF8" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="264" rx="22" fill="url(#bg)"/>
+  <rect width="1120" height="264" rx="22" fill="url(#grid)"/>
+  <g fill="none" stroke="#38BDF8" stroke-opacity=".38" stroke-width="2">
+    <path d="M0 207H102L150 255H350M780 0V30L830 80H1120M891 264V218L925 184H1120"/>
+    <circle cx="102" cy="207" r="5" fill="#38BDF8"/><circle cx="830" cy="80" r="5" fill="#38BDF8"/><circle cx="925" cy="184" r="5" fill="#38BDF8"/>
+  </g>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <rect x="56" y="47" width="5" height="170" rx="2.5" fill="#38BDF8"/>
+    <text x="85" y="78" fill="#7DD3FC" font-size="17" font-weight="700" letter-spacing="4">PORTFÓLIO DE DESENVOLVIMENTO</text>
+    <text x="85" y="144" fill="#F8FAFC" font-size="60" font-weight="750" letter-spacing="-2">Silvio Marques</text>
+    <text x="87" y="184" fill="#CBD5E1" font-size="26">Software • Automação • Inteligência artificial</text>
+    <rect x="891" y="76" width="120" height="120" rx="26" fill="#0B1725" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M907 103H925M977 169H995" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+    <text x="951" y="151" text-anchor="middle" fill="#38BDF8" font-size="42" font-weight="800" letter-spacing="-3">SM</text>
+  </g>
+</svg>
